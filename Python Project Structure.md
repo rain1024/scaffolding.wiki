@@ -1,6 +1,11 @@
 According discussions in this link http://stackoverflow.com/questions/193161/what-is-the-best-project-structure-for-a-python-application#answer-5998845
 
-Project Structure for Python
+### Python Stack
+
+* Doc tool: `Sphinx`
+* Test tool: ``
+
+### Project Structure for Python
 
 ```
 .
