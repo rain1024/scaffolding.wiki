@@ -4,6 +4,8 @@ According discussions in this link http://stackoverflow.com/questions/193161/wha
 
 * Doc tool: `Sphinx`
 * Test tool: ``
+* Dependency management: ``
+* Task Runner: ``
 
 ### Project Structure for Python
 
