@@ -1,6 +1,11 @@
 According to this document http://www.scala-sbt.org/0.13/tutorial/Directories.html
 
-Project Structure for SBT
+### SBT Stack
+
+* Testing tool: `scalatest`
+* Documentation: `scaladoc`
+
+### Project Structure for SBT
 
 ```
 .
