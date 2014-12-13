@@ -21,19 +21,21 @@ According to this document http://www.scala-sbt.org/0.13/tutorial/Directories.ht
 
 ```
 
-### (1/3) Run project
+### Actions
+
+#### (1/3) Run project
 
 ```
 > sbt run
 ```
 
-### (2/3) Test project
+#### (2/3) Test project
 
 ```
 > sbt test
 ```
 
-### (3/3) Generate Documentation
+#### (3/3) Generate Documentation
 
 ```
 > sbt doc
