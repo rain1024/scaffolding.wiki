@@ -1,5 +1,3 @@
-According to this document http://www.scala-sbt.org/0.13/tutorial/Directories.html
-
 ### SBT Stack
 
 * Testing tool: `scalatest`
@@ -40,3 +38,6 @@ According to this document http://www.scala-sbt.org/0.13/tutorial/Directories.ht
 ```
 > sbt doc
 ```
+
+### References
+*  Scala-sbt.org, (2014). Getting Started with sbt — Directory structure. [online] Available at: http://www.scala-sbt.org/0.13/tutorial/Directories.html [Accessed 13 Dec. 2014].
