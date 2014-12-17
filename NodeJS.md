@@ -1,4 +1,4 @@
-Test: Mocha
+Test: Mocha and [Chaijs](http://chaijs.com/)
 
 Install Mocha
 
