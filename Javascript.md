@@ -9,7 +9,7 @@
 
 * http://www.lsauer.com/2013/05/javascript-documentation-generator.html
 
-YUIDoc:
+**YUIDoc**
 
-Pros: common syntax
-Cons: Cannot make it offline
+* Pros: common syntax
+* Cons: Cannot make it offline
