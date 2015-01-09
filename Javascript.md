@@ -2,5 +2,5 @@
 
 * Doc tool: `Sphinx`
 * Dependency management: `bower`
-* Test tool: `QUnit`
+* Test tool: [`QUnit`](http://qunitjs.com/)
 * Task Runner: ``
