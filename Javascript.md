@@ -1,6 +1,6 @@
 ### Javascript Stack
 
-* Doc tool: ``
+* Doc tool: [`YUIDoc`](http://yui.github.io/yuidoc/#example-class-block)
 * Dependency management: `bower`
 * Test tool: [`QUnit`](http://qunitjs.com/)
 * Task Runner: [`livereload`](http://livereload.com/)
