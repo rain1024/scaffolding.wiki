@@ -9,7 +9,12 @@
 
 * http://www.lsauer.com/2013/05/javascript-documentation-generator.html
 
+**JSDuck**
+
+* Pros: [updating]
+* Cons: [updating]
+
 **YUIDoc**
 
 * Pros: common syntax
-* Cons: Cannot make it offline
+* Cons: Not pretty, Cannot make it offline
