@@ -1,6 +1,6 @@
 ### Javascript Stack
 
-* **Doc tool**: `Winner`: [`jsduck`](https://github.com/senchalabs/jsduck)**
+* **Doc tool**: `Winner`: [`jsduck`](https://github.com/senchalabs/jsduck)
     * RU: [`YUIDoc`](http://yui.github.io/yuidoc/#example-class-block)
 * Dependency management: [`bower`](http://bower.io/)
 * Test tool: [`QUnit`](http://qunitjs.com/)
