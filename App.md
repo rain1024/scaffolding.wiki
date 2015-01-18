@@ -1,10 +1,10 @@
-## HTML
+### HTML
 
-## CSS
+### CSS
 sass/Compass
 
-## Design
+### Design
 Material Design
 
-## Icon Generator
+### Icon Generator
 
